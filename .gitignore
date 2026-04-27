@@ -1,0 +1,56 @@
+# Build output
+node_modules/
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Tauri
+lumo-app/src-tauri/target/
+lumo-app/src-tauri/gen/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+lumo-backend/.venv/
+
+# Secrets / runtime config
+lumo-backend/.env
+lumo_config.json
+
+# Pipeline artifacts (per-machine outputs)
+audio.wav
+auth_state.json
+transcript.jsonl
+editor_clips.json
+highlights.json
+qwen_omni_raw.json
+props.json
+packaging.json
+eval_*.json
+screen_*.json
+new_highlights.json
+live_room_video.mp4
+live_room_video.mp4.bak-*
+flower_joined.mp4
+output_flower*.mp4
+highlight*.mp4
+screen_*.mp4
+tiktok_final.mp4
+ScreenRecording_*.MP4
+ScreenRecording_*.mp4
+*.wav
+frames/
+flower-text/public/
+*.bak
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Tooling state
+.claude/
+.superpowers/
